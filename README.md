@@ -52,15 +52,7 @@ data_cleaning_app/
 ## 🚀 Recommended Environment & Running the App
 
 ### Recommended Stable Environment (Python 3.11):
-To prevent C-extension binary crashes (such as Segmentation faults in pre-release Python 3.14), use the stable Python 3.11 conda environment `mini_dash`:
 
-```bash
-conda activate mini_dash
-streamlit run app.py
-```
-
-### Alternative Installation (Clean Virtual Environment)
-If creating a fresh virtual environment:
 ```bash
 conda create -n cafe_cleaner python=3.11 -y
 conda activate cafe_cleaner
