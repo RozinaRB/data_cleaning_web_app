@@ -44,7 +44,6 @@ data_cleaning_app/
 ├── dirty_cafe_sales.csv       # Raw sample cafe sales dataset (10,000 rows)
 ├── cleaner.py                 # Core Polars data cleaning & recovery module
 ├── app.py                     # Streamlit multi-step web application
-├── plan.md                    # Detailed architectural and implementation plan
 └── README.md                  # Comprehensive documentation
 ```
 
